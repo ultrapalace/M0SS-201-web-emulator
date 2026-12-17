@@ -1,0 +1,538 @@
+{
+  "1": {
+    "name": "sg_len",
+    "type": "MOD",
+    "button": 18,
+    "min": 2.0,
+    "max": 32.0,
+    "numeric": true
+  },
+  "2": {
+    "name": "sg_smth",
+    "type": "MOD",
+    "button": 17,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "3": {
+    "name": "sg_rate",
+    "type": "MOD",
+    "button": 21,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "4": {
+    "name": "sg_rcl",
+    "type": "MOD",
+    "button": 20,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "5": {
+    "name": "gate_sel",
+    "type": "SEL",
+    "button": 0,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "63": {
+    "name": "legato",
+    "type": "ALT_SEL",
+    "button": 0,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "6": {
+    "name": "env_mode",
+    "type": "SEL",
+    "button": 1,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "7": {
+    "name": "env_att",
+    "type": "MOD",
+    "button": 3,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "8": {
+    "name": "env_rel",
+    "type": "MOD",
+    "button": 4,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "9": {
+    "name": "env_crv",
+    "type": "ALT",
+    "button": 1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "65": {
+    "name": "dly_flt",
+    "type": "ALT",
+    "button": 21,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "66": {
+    "name": "os1_dtn",
+    "type": "SPECIAL",
+    "button": 16,
+    "min": -1.0,
+    "max": 1.01,
+    "numeric": false
+  },
+  "10": {
+    "name": "os1_oct",
+    "type": "SEL",
+    "button": 16,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "11": {
+    "name": "os1_wave",
+    "type": "SEL",
+    "button": 22,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "12": {
+    "name": "os1_qtz",
+    "type": "ALT",
+    "button": 16,
+    "min": 0.0,
+    "max": 11.0,
+    "numeric": true
+  },
+  "13": {
+    "name": "os1_gld",
+    "type": "ALT",
+    "button": 22,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "14": {
+    "name": "os2_wave",
+    "type": "ALT_SEL",
+    "button": 7,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "15": {
+    "name": "os2_tune",
+    "type": "MOD",
+    "button": 7,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "16": {
+    "name": "os2_hilo",
+    "type": "SEL",
+    "button": 5,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "17": {
+    "name": "os2_kt",
+    "type": "ALT_SEL",
+    "button": 5,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "64": {
+    "name": "os_retrig",
+    "type": "ALT_SEL",
+    "button": 11,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "18": {
+    "name": "bus_idx",
+    "type": "MOD",
+    "button": 23,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "19": {
+    "name": "bus_sel",
+    "type": "ALT_SEL",
+    "button": 23,
+    "min": 0.0,
+    "max": 2.0,
+    "numeric": false
+  },
+  "20": {
+    "name": "mx_os1",
+    "type": "MOD",
+    "button": 19,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "21": {
+    "name": "mx_os2",
+    "type": "MOD",
+    "button": 13,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "22": {
+    "name": "mx_sg",
+    "type": "ALT",
+    "button": 19,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "23": {
+    "name": "mx_env",
+    "type": "ALT",
+    "button": 13,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "24": {
+    "name": "fold_timb",
+    "type": "MOD",
+    "button": 6,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "25": {
+    "name": "fold_bias",
+    "type": "MOD",
+    "button": 9,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "26": {
+    "name": "pb_up",
+    "type": "ALT",
+    "button": 10,
+    "min": 1.0,
+    "max": 24.0,
+    "numeric": true
+  },
+  "27": {
+    "name": "pb_down",
+    "type": "ALT",
+    "button": 12,
+    "min": 1.0,
+    "max": 24.0,
+    "numeric": true
+  },
+  "28": {
+    "name": "amp_sel",
+    "type": "SEL",
+    "button": 2,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "29": {
+    "name": "vol",
+    "type": "ALT",
+    "button": 2,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "30": {
+    "name": "dly_tm",
+    "type": "ALT",
+    "button": 17,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "31": {
+    "name": "dly_mx",
+    "type": "ALT",
+    "button": 18,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "32": {
+    "name": "dly_fb",
+    "type": "ALT",
+    "button": 20,
+    "min": 0.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "33": {
+    "name": "mtx[OS2_I_S][OS1_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "34": {
+    "name": "mtx[OS2_I_S][IDX_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "35": {
+    "name": "mtx[OS2_I_S][OS2_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "36": {
+    "name": "mtx[OS2_I_S][SMTH_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "37": {
+    "name": "mtx[OS2_I_S][RATE_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "38": {
+    "name": "mtx[OS2_I_S][RCL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "39": {
+    "name": "mtx[OS2_I_S][ATT_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "40": {
+    "name": "mtx[OS2_I_S][REL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "41": {
+    "name": "mtx[OS2_I_S][TIMB_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "42": {
+    "name": "mtx[OS2_I_S][AMP_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "43": {
+    "name": "mtx[SG_I_S][OS1_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "44": {
+    "name": "mtx[SG_I_S][IDX_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "45": {
+    "name": "mtx[SG_I_S][OS2_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "46": {
+    "name": "mtx[SG_I_S][SMTH_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "47": {
+    "name": "mtx[SG_I_S][RATE_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "48": {
+    "name": "mtx[SG_I_S][RCL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "49": {
+    "name": "mtx[SG_I_S][ATT_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "50": {
+    "name": "mtx[SG_I_S][REL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "51": {
+    "name": "mtx[SG_I_S][TIMB_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "52": {
+    "name": "mtx[SG_I_S][AMP_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "53": {
+    "name": "mtx[ENV_I_S][OS1_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "54": {
+    "name": "mtx[ENV_I_S][IDX_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "55": {
+    "name": "mtx[ENV_I_S][OS2_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "56": {
+    "name": "mtx[ENV_I_S][SMTH_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "57": {
+    "name": "mtx[ENV_I_S][RATE_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "58": {
+    "name": "mtx[ENV_I_S][RCL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "59": {
+    "name": "mtx[ENV_I_S][ATT_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "60": {
+    "name": "mtx[ENV_I_S][REL_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "61": {
+    "name": "mtx[ENV_I_S][TIMB_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "62": {
+    "name": "mtx[ENV_I_S][AMP_I]",
+    "type": "MTX",
+    "button": -1,
+    "min": -1.0,
+    "max": 1.0,
+    "numeric": false
+  },
+  "0": {
+    "name": "midi_chan",
+    "type": "ALT",
+    "button": 6,
+    "min": 1.0,
+    "max": 17.0,
+    "numeric": true
+  }
+}
